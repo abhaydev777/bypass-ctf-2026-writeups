@@ -10,6 +10,4 @@ The intended route is to discover a hidden admin function in the app and call it
 By the time I had the endpoint mapped out, the challenge had already been cleared on the board by a teammate working the same app, so no points were lost and I stopped poking at it. The exact accepted flag was submitted from the teammate's side and was not captured on mine, so I am leaving it out rather than guessing. The mechanism (reach the hidden admin function and have it return the flag directly) is the key takeaway for this one.
 
 ## Flag
-```
-BYPASS_CTF{NOT-RECOVERED}
-```
+_Cleared on the team account; the exact accepted flag is being confirmed and will be added._

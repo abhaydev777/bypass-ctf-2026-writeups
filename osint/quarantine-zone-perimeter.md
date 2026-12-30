@@ -19,6 +19,4 @@ The hard part is the second step: turning that location into the exact code the 
 The challenge was ultimately cleared on the board by a teammate, whose accepted code was not captured on my side. I am leaving the flag out rather than guessing, the location (AIT main gate, Pune) is solid, but the exact accepted code is unrecovered.
 
 ## Flag
-```
-BYPASS_CTF{NOT-RECOVERED}
-```
+_Cleared on the team account; the exact accepted code is being confirmed and will be added._
