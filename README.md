@@ -38,6 +38,8 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 - [WLF Courier Intercept](forensics/wlf-courier-intercept.md) — 100
 - [Quarantine Ward Six](forensics/quarantine-ward-six.md) — 100
 - [Firefly Radio Silence](forensics/firefly-radio-silence.md) — 150
+- [Ashen Testament](forensics/ashen-testament.md) — 200
+- [Greyhaven: The Last Evacuation](forensics/greyhaven-the-last-evacuation.md) — 150
 
 ### 🌐 OSINT
 - [Overlook Milepost](osint/overlook-milepost.md) — 100
@@ -49,6 +51,7 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 - [Left Behind](osint/left-behind.md) — 250
 - [Quarantine Zone Perimeter](osint/quarantine-zone-perimeter.md) — 100
 - [The Forgotten Supply Cache](osint/the-forgotten-supply-cache.md) — 150
+- [Jackson's Lost Patrol](osint/jacksons-lost-patrol.md) — 150
 
 ### ⚙️ Reverse Engineering
 - [Pittsburgh Checkpoint](rev/pittsburgh-checkpoint.md) — 150
@@ -83,6 +86,7 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 - [The Drawer Ledger](stego/the-drawer-ledger.md) — 150
 - [Dead Air Hymn](stego/dead-air-hymn.md) — 200
 - [The Colours We Lost](stego/the-colours-we-lost.md) — 150
+- [The Last Exposure](stego/the-last-exposure.md) — 100
 
 ### 🔌 Hardware
 - [dead air](hardware/dead-air.md) — 150
@@ -107,4 +111,4 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 
 ## Contributors
 - **abhay_777** — the bulk of the solves across all categories.
-- **abhishek805110** — 13 solves. Write-ups included: Quarantine Ward Six, Firefly Radio Silence (Forensics). Pending: Firefly Archive, Marlene's Ledger, The Shifting Transmission (Crypto); Ashen Testament, A Photograph for Sarah, Joel's Tuning Fork, The Silence of Fireflies, Greyhaven: The Last Evacuation (Forensics); Jackson's Lost Patrol (OSINT); Reliquary (Pwn); The Last Exposure (Stego).
+- **abhishek805110** — 13 solves. Write-ups included: Ashen Testament, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence (Forensics); Jackson's Lost Patrol (OSINT); The Last Exposure (Stego). Remaining: Firefly Archive, Marlene's Ledger, The Shifting Transmission (Crypto); A Photograph for Sarah, Joel's Tuning Fork, The Silence of Fireflies (Forensics); Reliquary (Pwn).
