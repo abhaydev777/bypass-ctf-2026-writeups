@@ -36,6 +36,8 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 - [crosstalk](forensics/crosstalk.md) — 200
 - [Mercy's Last Resonance](forensics/mercys-last-resonance.md) — 150
 - [WLF Courier Intercept](forensics/wlf-courier-intercept.md) — 100
+- [Quarantine Ward Six](forensics/quarantine-ward-six.md) — 100
+- [Firefly Radio Silence](forensics/firefly-radio-silence.md) — 150
 
 ### 🌐 OSINT
 - [Overlook Milepost](osint/overlook-milepost.md) — 100
@@ -105,4 +107,4 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 
 ## Contributors
 - **abhay_777** — the bulk of the solves across all categories.
-- **abhishek805110** — Firefly Archive, Marlene's Ledger, The Shifting Transmission (Crypto); Ashen Testament, A Photograph for Sarah, Joel's Tuning Fork, The Silence of Fireflies, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence (Forensics); Jackson's Lost Patrol (OSINT); Reliquary (Pwn); The Last Exposure (Stego). _(Write-ups in each category folder.)_
+- **abhishek805110** — 13 solves. Write-ups included: Quarantine Ward Six, Firefly Radio Silence (Forensics). Pending: Firefly Archive, Marlene's Ledger, The Shifting Transmission (Crypto); Ashen Testament, A Photograph for Sarah, Joel's Tuning Fork, The Silence of Fireflies, Greyhaven: The Last Evacuation (Forensics); Jackson's Lost Patrol (OSINT); Reliquary (Pwn); The Last Exposure (Stego).
