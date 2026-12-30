@@ -24,6 +24,7 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 - [Cordyceps Transmission](crypto/cordyceps-transmission.md) — 150
 - [The Vaccine Courier](crypto/the-vaccine-courier.md) — 100
 - [The Broken Compass](crypto/the-broken-compass.md) — 150
+- [The Shifting Transmission](crypto/the-shifting-transmission.md) — 150
 
 ### 🔎 Forensics
 - [Seattle Subway Echo](forensics/seattle-subway-echo.md) — 150
@@ -40,6 +41,7 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 - [Firefly Radio Silence](forensics/firefly-radio-silence.md) — 150
 - [Ashen Testament](forensics/ashen-testament.md) — 200
 - [Greyhaven: The Last Evacuation](forensics/greyhaven-the-last-evacuation.md) — 150
+- [The Silence of Fireflies](forensics/the-silence-of-fireflies.md) — 150
 
 ### 🌐 OSINT
 - [Overlook Milepost](osint/overlook-milepost.md) — 100
@@ -111,4 +113,4 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 
 ## Contributors
 - **abhay_777** — the bulk of the solves across all categories.
-- **abhishek805110** — 13 solves. Write-ups included: Ashen Testament, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence (Forensics); Jackson's Lost Patrol (OSINT); The Last Exposure (Stego). Remaining: Firefly Archive, Marlene's Ledger, The Shifting Transmission (Crypto); A Photograph for Sarah, Joel's Tuning Fork, The Silence of Fireflies (Forensics); Reliquary (Pwn).
+- **abhishek805110** — 13 solves. Write-ups included: The Shifting Transmission (Crypto); Ashen Testament, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence, The Silence of Fireflies (Forensics); Jackson's Lost Patrol (OSINT); The Last Exposure (Stego). Remaining: Firefly Archive, Marlene's Ledger (Crypto); A Photograph for Sarah, Joel's Tuning Fork (Forensics); Reliquary (Pwn).
