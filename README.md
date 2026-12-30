@@ -26,6 +26,7 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 - [The Broken Compass](crypto/the-broken-compass.md) — 150
 - [The Shifting Transmission](crypto/the-shifting-transmission.md) — 150
 - [Marlene's Ledger](crypto/marlenes-ledger.md) — 100
+- [Firefly Archive](crypto/firefly-archive.md) — 200
 
 ### 🔎 Forensics
 - [Seattle Subway Echo](forensics/seattle-subway-echo.md) — 150
@@ -116,4 +117,4 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 
 ## Contributors
 - **abhay_777** — the bulk of the solves across all categories.
-- **abhishek805110** — 13 solves. Write-ups included: The Shifting Transmission (Crypto); Ashen Testament, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence, The Silence of Fireflies (Forensics); Jackson's Lost Patrol (OSINT); The Last Exposure (Stego). Remaining: Firefly Archive (Crypto); A Photograph for Sarah (Forensics).
+- **abhishek805110** — 13 solves. Write-ups included: The Shifting Transmission (Crypto); Ashen Testament, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence, The Silence of Fireflies (Forensics); Jackson's Lost Patrol (OSINT); The Last Exposure (Stego). Remaining: A Photograph for Sarah (Forensics).
