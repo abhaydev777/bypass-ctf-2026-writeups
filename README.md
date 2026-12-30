@@ -45,6 +45,7 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 - [Greyhaven: The Last Evacuation](forensics/greyhaven-the-last-evacuation.md) — 150
 - [The Silence of Fireflies](forensics/the-silence-of-fireflies.md) — 150
 - [Joel's Tuning Fork](forensics/joels-tuning-fork.md) — 100
+- [A Photograph for Sarah](forensics/a-photograph-for-sarah.md) — 100
 
 ### 🌐 OSINT
 - [Overlook Milepost](osint/overlook-milepost.md) — 100
@@ -117,4 +118,6 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 
 ## Contributors
 - **abhay_777** — the bulk of the solves across all categories.
-- **abhishek805110** — 13 solves. Write-ups included: The Shifting Transmission (Crypto); Ashen Testament, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence, The Silence of Fireflies (Forensics); Jackson's Lost Patrol (OSINT); The Last Exposure (Stego). Remaining: A Photograph for Sarah (Forensics).
+- **abhishek805110** — 13 solves, all written up: Firefly Archive, Marlene's Ledger, The Shifting Transmission (Crypto); Ashen Testament, A Photograph for Sarah, Joel's Tuning Fork, The Silence of Fireflies, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence (Forensics); Jackson's Lost Patrol (OSINT); Reliquary (Pwn); The Last Exposure (Stego).
+
+_Flags pending on two challenges — **Need To Know** (Web) and **Quarantine Zone Perimeter** (OSINT): both were solved on the team account during the event, and their write-ups document the full method; the exact accepted flag string is still being confirmed._
