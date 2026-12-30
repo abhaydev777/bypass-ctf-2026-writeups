@@ -99,6 +99,7 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 ### 💥 Pwn
 - [Cuttlefish](pwn/cuttlefish.md) — 100
 - [Obelisk](pwn/obelisk.md) — 100
+- [Reliquary](pwn/reliquary.md) — 150
 
 ### 🕸️ Web
 - [Internal Ops Panel](web/internal-ops-panel.md) — 250
@@ -113,4 +114,4 @@ Write-ups for every challenge our team solved in the Bypass CTF 2026-27 online r
 
 ## Contributors
 - **abhay_777** — the bulk of the solves across all categories.
-- **abhishek805110** — 13 solves. Write-ups included: The Shifting Transmission (Crypto); Ashen Testament, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence, The Silence of Fireflies (Forensics); Jackson's Lost Patrol (OSINT); The Last Exposure (Stego). Remaining: Firefly Archive, Marlene's Ledger (Crypto); A Photograph for Sarah, Joel's Tuning Fork (Forensics); Reliquary (Pwn).
+- **abhishek805110** — 13 solves. Write-ups included: The Shifting Transmission (Crypto); Ashen Testament, Greyhaven: The Last Evacuation, Quarantine Ward Six, Firefly Radio Silence, The Silence of Fireflies (Forensics); Jackson's Lost Patrol (OSINT); The Last Exposure (Stego). Remaining: Firefly Archive, Marlene's Ledger (Crypto); A Photograph for Sarah, Joel's Tuning Fork (Forensics).
