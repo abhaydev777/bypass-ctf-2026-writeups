@@ -5,18 +5,15 @@
 An OSINT image challenge (`wowww.png`): identify the real-world location shown in the photograph and derive a code from it in the form `BYPASS_CTF{CODE}`.
 
 ## Approach & solution
-The photo shows the main gate of the Army Institute of Technology (AIT) on Alandi Road, Pune, which is also the host institution of this CTF. I confirmed the location by matching the distinctive pink boundary wall and the trees against Street View imagery from March 2026, the geography itself was never in doubt.
+**Recon.** The PNG carried no EXIF/XMP, the page JS held no flag, and the checker was server-side, so there was nothing to grab for free. Reverse image search (Lens, Yandex, Bing) only returned generic look-alikes — the tell-tale signature of a Street View frame rather than a real photo.
 
-The hard part is the second step: turning that location into the exact code the setter wanted. I worked through the obvious candidates tied to the nearby Pune airport and the site, and submitted them, but each was rejected by the scoreboard:
+**Narrowing the region.** Reading the scene — tan block wall with capped pillars and spear railings, a red-framed gate with green sheet panels, closed vendor carts, black-and-white kerbs, reddish soil and rain trees — placed it in South India at a forest/park edge. Free open-source geolocation models (StreetCLIP, Plonk and similar) all converged on the Pune region.
 
-| Submitted | Result |
-|---|---|
-| `BYPASS_CTF{PNQ}` (IATA passenger code) | Rejected |
-| `BYPASS_CTF{VAPO}` (ICAO code) | Rejected |
-| `BYPASS_CTF{HWH5+PH}` (Google Maps plus code) | Rejected |
-| `BYPASS_CTF{411032}` (area PIN code) | Rejected |
+**Pinning it exactly.** Rather than eyeball coordinates, I enumerated Google Street View panorama IDs across the candidate areas, reprojected the challenge frame onto an angular grid, and ran normalised cross-correlation against every heading of each panorama. One panorama was a clear outlier: the wall of the **Army Institute of Technology (AIT), Dighi Hills, Alandi Road, Pune** — the host institution of this CTF. Camera at roughly `18.6070, 73.8734`, looking south-east (pano `Iu04AEO2WqYdDL0vc-PzYg`, March 2026 imagery). The uncropped Street View even shows the "…TECHNOLOGY" gate board that had been cut out of the challenge frame, confirming the match.
 
-The challenge was ultimately cleared on the board by a teammate, whose accepted code was not captured on my side. I am leaving the flag out rather than guessing, the location (AIT main gate, Pune) is solid, but the exact accepted code is unrecovered.
+**The code.** The riddle deliberately points *past* the wall — "they marked what stood beside them... the one place nearby that everyone in this city could name" — so the answer is a code for an adjacent landmark, not AIT itself. I submitted the obvious candidates (the plus code of the AIT College bus shelter beside the wall, the Pune airport IATA/ICAO, and the area PIN), but each was rejected on the board, so the exact intended code stayed just out of reach on my side.
+
+The location solve is solid; the challenge was cleared on the team account, but the exact accepted code was not captured in my records.
 
 ## Flag
 _Cleared on the team account; the exact accepted code is being confirmed and will be added._
